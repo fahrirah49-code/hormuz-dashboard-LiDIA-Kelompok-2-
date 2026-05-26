@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Blokade Selat Hormuz 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Hanken+Grotesk:wght@400;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#0f0d0a;--p:#1a1610;--p2:#221c14;--ln:#332a1e;--cr:#f0e6d2;--mu:#8c7d6a;--am:#ff8a2b;--rd:#e8503a;--bl:#3a9ce8;--gn:#4cc38a}
+html{-webkit-text-size-adjust:100%}
+body{font-family:'Hanken Grotesk',sans-serif;background:var(--bg);color:var(--cr);min-height:100vh;padding:16px;
+background-image:radial-gradient(ellipse 1100px 500px at 65% -8%,rgba(255,138,43,.08),transparent),
+radial-gradient(ellipse 800px 400px at 5% 105%,rgba(58,156,232,.06),transparent)}
+.W{max-width:1260px;margin:0 auto}
+
+/* header */
+.hd{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px;border-bottom:1px solid var(--ln);padding-bottom:14px;margin-bottom:14px}
+.ki{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:3px;color:var(--am);text-transform:uppercase}
+h1{font-family:'Anton',sans-serif;font-size:clamp(28px,5vw,54px);line-height:.92;text-transform:uppercase;margin:5px 0 0}
+h1 b{color:var(--am);font-weight:inherit}
+.su{color:var(--mu);font-size:12.5px;max-width:480px;margin-top:5px}
+.ss{display:flex;gap:8px;flex-wrap:wrap}
+.st{background:var(--p);border:1px solid var(--ln);border-radius:10px;padding:7px 11px;min-width:78px}
+.st strong{font-family:'JetBrains Mono',monospace;font-size:17px;display:block}
+.st small{color:var(--mu);font-size:9px;letter-spacing:1px;text-transform:uppercase}
+
+/* grid */
+.G{display:grid;grid-template-columns:1.55fr 1fr;gap:14px;margin-top:14px}
+@media(max-width:860px){.G{grid-template-columns:1fr}}
+.C{background:var(--p);border:1px solid var(--ln);border-radius:14px;padding:13px;overflow:hidden}
+
+/* map header */
+.mh{display:flex;align-items:center;justify-content:space-between;margin-bottom:7px;gap:8px;flex-wrap:wrap}
+.mt{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:2px;color:var(--mu);text-transform:uppercase}
+.tg{display:flex;border:1px solid var(--ln);border-radius:999px;overflow:hidden}
+.tg button{background:0;color:var(--mu);border:0;padding:5px 11px;font-size:10px;font-family:'JetBrains Mono',monospace;letter-spacing:1px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.tg button.on{background:var(--am);color:#1a1209;font-weight:700}
+
+/* svg map */
+#M{width:100%;height:auto;display:block;border-radius:8px;-webkit-user-select:none;user-select:none}
+
+/* legend */
+.lg{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px;font-size:10px;color:var(--mu)}
+.lg i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:4px;vertical-align:middle}
+
+/* detail empty */
+.em{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;min-height:340px;color:var(--mu)}
+.em .bg{font-family:'Anton',sans-serif;font-size:44px;color:var(--ln)}
+
+/* detail filled */
+.dt{display:flex;align-items:center;gap:10px}
+.fl{font-size:38px;line-height:1}
+.cn{font-family:'Anton',sans-serif;font-size:28px;text-transform:uppercase;line-height:1}
+.bd{display:flex;gap:5px;flex-wrap:wrap;margin-top:6px}
+.ba{font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:1px;padding:3px 8px;border-radius:999px;border:1px solid var(--ln);text-transform:uppercase}
+.bc{font-family:'Anton',sans-serif;font-size:50px;line-height:1;margin:12px 0 2px}
+.lb{color:var(--mu);font-size:11px;font-family:'JetBrains Mono',monospace}
+.rw{display:flex;gap:8px;margin:10px 0}
+.mn{flex:1;background:var(--p2);border:1px solid var(--ln);border-radius:9px;padding:8px 10px}
+.mn small{color:var(--mu);font-size:9px;letter-spacing:1px;text-transform:uppercase;display:block}
+.mn strong{font-family:'JetBrains Mono',monospace;font-size:15px}
+.nt{background:var(--p2);border-left:3px solid var(--am);border-radius:7px;padding:10px 12px;font-size:12.5px;line-height:1.5;margin-top:5px}
+.nt.at{border-left-color:var(--gn)}
+.nt.ap{border-left-color:var(--rd)}
+.sr{font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--mu);margin-top:6px}
+.ab{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:1px;padding:3px 7px;border-radius:5px;text-transform:uppercase;margin-bottom:6px}
+.fo{color:var(--mu);font-size:10px;text-align:center;margin-top:16px;font-family:'JetBrains Mono',monospace;letter-spacing:1px}
+
+/* chart */
+.cc{margin-top:12px;background:var(--p2);border:1px solid var(--ln);border-radius:8px;padding:10px 6px 6px}
+
+@keyframes pls{0%{r:6;opacity:.7}100%{r:34;opacity:0}}
+.pr{animation:pls 2.4s ease-out infinite}
+</style>
+</head>
+<body>
+<div class="W">
+<div class="hd">
+<div>
+<div class="ki">WI2002 · LiDIA · K21 · Kelompok 2</div>
+<h1>Blokade Selat <b>Hormuz</b> 2026</h1>
+<p class="su">Dashboard interaktif variabilitas harga BBM 19 negara. Klik titik negara pada peta.</p>
+</div>
+<div class="ss">
+<div class="st"><strong>19</strong><small>Negara</small></div>
+<div class="st"><strong>21.53%</strong><small>Rata-rata</small></div>
+<div class="st"><strong>r = 0,344</strong><small>Korelasi</small></div>
+</div>
+</div>
+
+<div class="G">
+<div class="C">
+<div class="mh">
+<span class="mt">Peta Sebaran</span>
+<div class="tg" id="TG"></div>
+</div>
+<svg id="M" viewBox="0 0 1000 500"></svg>
+<div class="lg" id="LG"></div>
+</div>
+<div class="C" id="DP"></div>
+</div>
+<div class="fo">DATA: The Global Economy · Trading Economics · Global Petrol Prices · Jan–Apr 2026</div>
+</div>
+
+<script>
+// ═══════════════════════════════════════════════
+// DATA
+// ═══════════════════════════════════════════════
+var D=[
+{id:"sa",n:"Arab Saudi",f:"🇸🇦",b:"Asia",s:"Eksportir",d:820,lo:45,la:24,p:[.62,.62,.62,.70],c:12.90,
+ t:"Produsen besar dengan subsidi domestik parsial sehingga kenaikan harga tertahan."},
+{id:"ae",n:"Uni Emirat Arab",f:"🇦🇪",b:"Asia",s:"Eksportir",d:320,lo:54,la:24,p:[.66,.63,.68,.89],c:34.85,a:"p",
+ t:"PARADOKS TERBESAR. Jarak terdekat (320 km) & eksportir, tapi naik 34,85%. Subsidi BBM minimal sejak 2015 → harga domestik ikut pasar global tanpa buffer.",
+ r:"Statista (Mei 2026): diesel UAE naik >85%."},
+{id:"id",n:"Indonesia",f:"🇮🇩",b:"Asia",s:"Eksportir",d:6600,lo:118,la:-2,p:[.60,.60,.59,.72],c:20.00,
+ t:"Eksportir neto secara agregat, namun tetap impor BBM olahan. Cadangan BBM nasional hanya ~20 hari saat krisis."},
+{id:"jp",n:"Jepang",f:"🇯🇵",b:"Asia",s:"Importir",d:8100,lo:138,la:36,p:[1.02,1.01,1.11,1.11],c:8.82,a:"t",
+ t:"Importir tapi tahan (8,82%). Melepas cadangan minyak strategis (SPR) ke pasar domestik untuk memutus rantai kepanikan.",
+ r:"Wikipedia — 2026 Iran war fuel crisis."},
+{id:"dk",n:"Denmark",f:"🇩🇰",b:"Eropa",s:"Importir",d:5200,lo:10,la:56,p:[2.22,2.26,2.54,2.18],c:-1.80,a:"t",
+ t:"SATU-SATUNYA YANG TURUN (-1,80%). 94,4% pembelian mobil baru sudah listrik + pajak listrik dipotong 72,7→0,8 øre/kWh efektif Jan 2026.",
+ r:"Mobility Denmark; KPMG Tax Flash (Feb 2026)."},
+{id:"de",n:"Jerman",f:"🇩🇪",b:"Eropa",s:"Importir",d:4600,lo:10,la:51,p:[2.19,2.18,2.47,2.52],c:15.07,
+ t:"Pajak energi EU tinggi → harga awal sudah mahal, kenaikan persentase moderat."},
+{id:"gb",n:"Inggris",f:"🇬🇧",b:"Eropa",s:"Importir",d:5600,lo:-2,la:53,p:[1.77,1.79,1.99,1.97],c:11.30,
+ t:"Pasar dengan komponen pajak tinggi; kenaikan moderat."},
+{id:"ng",n:"Nigeria",f:"🇳🇬",b:"Afrika",s:"Importir",d:5600,lo:8,la:9,p:[.60,.76,.90,.88],c:46.67,
+ t:"Importir BBM olahan meski produsen minyak mentah (kilang tak memadai) → sangat rentan, naik tinggi."},
+{id:"eg",n:"Mesir",f:"🇪🇬",b:"Afrika",s:"Importir",d:2200,lo:30,la:27,p:[.41,.40,.42,.43],c:4.88,
+ t:"Subsidi BBM kuat menahan harga domestik meski lokasinya dekat Hormuz."},
+{id:"za",n:"Afrika Selatan",f:"🇿🇦",b:"Afrika",s:"Eksportir",d:6400,lo:24,la:-29,p:[1.26,1.26,1.20,1.36],c:7.94,
+ t:"Bauran energi beragam + subsidi parsial → kenaikan kecil."},
+{id:"us",n:"Amerika Serikat",f:"🇺🇸",b:"Am. Utara",s:"Eksportir",d:11400,lo:-98,la:39,p:[.74,.77,.96,1.17],c:58.11,a:"p",
+ t:"LONJAKAN TERTINGGI (58,11%). Produsen besar tapi pasar BBM eceran sepenuhnya bebas tanpa subsidi → harga global langsung masuk 100%.",
+ r:"NPR (3 Mei 2026): $2,98 → $4,446/galon."},
+{id:"ca",n:"Kanada",f:"🇨🇦",b:"Am. Utara",s:"Eksportir",d:11000,lo:-100,la:58,p:[.99,1.20,1.28,1.49],c:50.51,a:"p",
+ t:"Naik 50,51%. Seperti AS — produsen besar tapi pasar bebas tanpa subsidi.",
+ r:"Wikipedia — 2026 Iran war fuel crisis."},
+{id:"mx",n:"Meksiko",f:"🇲🇽",b:"Am. Utara",s:"Importir",d:13500,lo:-102,la:23,p:[1.35,1.35,1.35,1.58],c:17.04,
+ t:"Importir dengan subsidi parsial → kenaikan moderat."},
+{id:"br",n:"Brasil",f:"🇧🇷",b:"Am. Selatan",s:"Eksportir",d:12000,lo:-52,la:-10,p:[1.22,1.23,1.29,1.31],c:7.38,a:"t",
+ t:"Jauh (12.000 km) tapi stabil. 75% kendaraan flex-fuel, campuran bensin standar 30% etanol.",
+ r:"AP / Washington Post (31 Mar 2026)."},
+{id:"ar",n:"Argentina",f:"🇦🇷",b:"Am. Selatan",s:"Importir",d:13800,lo:-64,la:-35,p:[1.08,1.108,1.186,1.52],c:40.74,
+ t:"Ekonomi rapuh, peso tidak stabil, subsidi terbatas → kenaikan tinggi."},
+{id:"cl",n:"Chile",f:"🇨🇱",b:"Am. Selatan",s:"Importir",d:14500,lo:-71,la:-33,p:[1.38,1.35,1.27,1.64],c:18.84,
+ t:"Importir penuh namun pasar relatif stabil dengan cadangan."},
+{id:"au",n:"Australia",f:"🇦🇺",b:"Oceania",s:"Eksportir",d:11000,lo:134,la:-25,p:[1.23,1.22,1.74,1.47],c:19.51,
+ t:"Eksportir dengan cadangan strategis cukup; kilang domestik terbatas."},
+{id:"nz",n:"Selandia Baru",f:"🇳🇿",b:"Oceania",s:"Importir",d:14200,lo:174,la:-41,p:[1.53,1.51,1.83,2.01],c:31.37,
+ t:"Importir penuh, jauh dari sumber alternatif → kenaikan cukup tinggi."},
+{id:"in",n:"India",f:"🇮🇳",b:"Asia",s:"Importir",d:2200,lo:79,la:22,p:[1.03,1.04,1.01,1.08],c:4.85,a:"t",
+ t:"Dekat (2.200 km) tapi naik kecil. Diversifikasi agresif ke minyak Rusia diskon (2,14 jt barel/hari) + harga pompa ditahan pemerintah.",
+ r:"CNBC (Apr 2026); Open Magazine."}
+];
+
+var CT=[
+[[-168,66],[-150,71],[-125,70],[-95,73],[-82,73],[-62,82],[-52,60],[-58,47],[-67,45],[-70,42],[-75,35],[-81,25],[-97,16],[-105,20],[-115,29],[-124,40],[-130,48],[-141,60]],
+[[-78,8],[-60,10],[-50,0],[-35,-5],[-35,-23],[-48,-25],[-58,-35],[-65,-42],[-72,-52],[-75,-44],[-71,-30],[-70,-18],[-78,-5],[-80,2]],
+[[-17,15],[-10,30],[10,37],[24,32],[35,30],[43,12],[51,12],[42,-2],[40,-15],[33,-26],[20,-35],[15,-30],[10,-5],[8,4],[-8,5]],
+[[-10,36],[-9,44],[-2,49],[2,51],[0,58],[10,58],[12,66],[28,70],[40,66],[42,48],[28,42],[20,40],[14,38],[3,42]],
+[[40,66],[60,71],[90,76],[120,73],[148,71],[162,68],[146,55],[140,45],[130,35],[122,30],[120,22],[105,10],[95,8],[80,8],[68,24],[58,26],[48,30],[45,40],[40,48]],
+[[95,6],[120,6],[140,1],[150,-9],[130,-10],[110,-9],[100,-3]],
+[[114,-22],[130,-12],[142,-11],[148,-20],[153,-28],[148,-38],[140,-38],[128,-32],[115,-35],[113,-26]],
+[[166,-46],[172,-41],[178,-37],[174,-41],[170,-46]]
+];
+
+var HZ={lo:56.5,la:26.5};
+var md="status",sel=null,hov=null;
+
+function px(lo){return((lo+180)/360)*1000}
+function py(la){return((90-la)/180)*500}
+function pred(d){return .00126*d+11.68}
+function sc(v){return v<0?"#3fa7d6":v<10?"#4cc38a":v<25?"#f2c14e":v<45?"#f08a3c":"#e8503a"}
+function ff(o){return md==="spike"?sc(o.c):o.s==="Eksportir"?"#e8503a":"#3a9ce8"}
+
+// ═══════════════════════════════════════════════
+// SVG HELPERS
+// ═══════════════════════════════════════════════
+var NS="http://www.w3.org/2000/svg";
+function el(tag,attrs,parent){
+  var e=document.createElementNS(NS,tag);
+  for(var k in attrs) e.setAttribute(k,attrs[k]);
+  if(parent) parent.appendChild(e);
+  return e;
+}
+
+// ═══════════════════════════════════════════════
+// MAP RENDER
+// ═══════════════════════════════════════════════
+function renderMap(){
+  var svg=document.getElementById("M");
+  svg.innerHTML="";
+
+  // background
+  el("rect",{width:1000,height:500,fill:"#161311",rx:8},svg);
+
+  // grid
+  for(var i=0;i<=10;i++) el("line",{x1:i*100,y1:0,x2:i*100,y2:500,stroke:"#1e1a14","stroke-width":1},svg);
+  for(var i=0;i<=6;i++) el("line",{x1:0,y1:i*83.3,x2:1000,y2:i*83.3,stroke:"#1e1a14","stroke-width":1},svg);
+
+  // continents
+  CT.forEach(function(poly){
+    el("polygon",{
+      points:poly.map(function(p){return px(p[0]).toFixed(1)+","+py(p[1]).toFixed(1)}).join(" "),
+      fill:"#2a2016",stroke:"#362c20","stroke-width":1.2,"stroke-linejoin":"round",opacity:.9
+    },svg);
+  });
+
+  // connection lines
+  D.forEach(function(o){
+    if(sel===o.id||hov===o.id){
+      el("line",{x1:px(HZ.lo),y1:py(HZ.la),x2:px(o.lo),y2:py(o.la),
+        stroke:"#ff8a2b","stroke-width":1.4,"stroke-dasharray":"5 4",opacity:.75},svg);
+    }
+  });
+
+  // Hormuz
+  el("circle",{cx:px(HZ.lo),cy:py(HZ.la),r:6,fill:"none",stroke:"#ff8a2b","stroke-width":2,class:"pr"},svg);
+  el("circle",{cx:px(HZ.lo),cy:py(HZ.la),r:5,fill:"#ff8a2b",stroke:"#fff3e0","stroke-width":1.3},svg);
+  el("text",{x:px(HZ.lo),y:py(HZ.la)-11,fill:"#ffb061","font-size":11,
+    "font-family":"JetBrains Mono,monospace","text-anchor":"middle","font-weight":700},svg).textContent="HORMUZ";
+
+  // markers
+  D.forEach(function(o){
+    var x=px(o.lo),y=py(o.la);
+    var act=sel===o.id,h=hov===o.id;
+    var r=act?12:h?10:7.5;
+    var col=ff(o);
+
+    var g=el("g",{style:"cursor:pointer"},svg);
+
+    // hit area — invisible bigger circle for easier tapping on iPad
+    el("circle",{cx:x,cy:y,r:22,fill:"transparent","pointer-events":"all"},g);
+
+    if(act||h) el("circle",{cx:x,cy:y,r:r+7,fill:col,opacity:.18},g);
+
+    el("circle",{cx:x,cy:y,r:r,fill:col,stroke:act?"#fff":"#13100c","stroke-width":act?2.2:1.5},g);
+
+    if(o.a) el("circle",{cx:x,cy:y,r:r-3,fill:"none",stroke:"#fff","stroke-width":1,opacity:.8},g);
+
+    if(act||h){
+      var tw=o.n.length*7+50;
+      el("rect",{x:x+12,y:y-23,width:tw,height:22,rx:5,fill:"#0d0b08",stroke:"#3a2f23"},g);
+      var txt=el("text",{x:x+18,y:y-8,fill:"#f0e6d2","font-size":11,"font-family":"JetBrains Mono,monospace"},g);
+      txt.textContent=o.n+" · "+(o.c>0?"+":"")+o.c+"%";
+    }
+
+    // EVENT LISTENERS — both touch and mouse
+    (function(country){
+      g.addEventListener("click",function(e){e.stopPropagation();sel=country.id;renderMap();renderDetail()});
+      g.addEventListener("touchstart",function(e){e.stopPropagation();e.preventDefault();sel=country.id;hov=country.id;renderMap();renderDetail()},{passive:false});
+      g.addEventListener("mouseenter",function(){hov=country.id;renderMap()});
+      g.addEventListener("mouseleave",function(){hov=null;renderMap()});
+    })(o);
+  });
+}
+
+// ═══════════════════════════════════════════════
+// CHART — pure Canvas 2D, drawn AFTER DOM insert
+// ═══════════════════════════════════════════════
+function paintChart(canvasId,prices,color){
+  var cv=document.getElementById(canvasId);
+  if(!cv){return}
+
+  // set canvas size to match container
+  var box=cv.parentElement;
+  var bw=box.clientWidth-12;
+  var bh=box.clientHeight-12;
+  if(bw<50) bw=280;
+  if(bh<50) bh=120;
+
+  var dpr=window.devicePixelRatio||2;
+  cv.width=bw*dpr;
+  cv.height=bh*dpr;
+  cv.style.width=bw+"px";
+  cv.style.height=bh+"px";
+
+  var ctx=cv.getContext("2d");
+  ctx.scale(dpr,dpr);
+
+  var w=bw,h=bh;
+  var pad={t:12,r:12,b:22,l:48};
+  var cw=w-pad.l-pad.r;
+  var ch=h-pad.t-pad.b;
+
+  var mn=Math.min.apply(null,prices);
+  var mx=Math.max.apply(null,prices);
+  var rng=mx-mn; if(rng===0) rng=0.1;
+  // add 10% padding
+  mn-=rng*.1; mx+=rng*.1; rng=mx-mn;
+
+  function gx(i){return pad.l+cw*(i/(prices.length-1))}
+  function gy(v){return pad.t+ch*(1-(v-mn)/rng)}
+
+  // grid lines
+  ctx.strokeStyle="#332a1e";
+  ctx.lineWidth=1;
+  for(var i=0;i<4;i++){
+    var yy=pad.t+ch*(i/3);
+    ctx.beginPath();ctx.moveTo(pad.l,yy);ctx.lineTo(w-pad.r,yy);ctx.stroke();
+  }
+
+  // Y axis labels
+  ctx.fillStyle="#8c7d6a";
+  ctx.font="10px 'JetBrains Mono',monospace";
+  ctx.textAlign="right";
+  ctx.textBaseline="middle";
+  for(var i=0;i<4;i++){
+    var val=mx-rng*(i/3);
+    var yy=pad.t+ch*(i/3);
+    ctx.fillText("$"+val.toFixed(2),pad.l-6,yy);
+  }
+
+  // X axis labels
+  var months=["Jan","Feb","Mar","Apr"];
+  ctx.textAlign="center";
+  ctx.textBaseline="top";
+  months.forEach(function(m,i){
+    ctx.fillText(m,gx(i),h-pad.b+6);
+  });
+
+  // gradient fill
+  var grad=ctx.createLinearGradient(0,pad.t,0,h-pad.b);
+  grad.addColorStop(0,color+"44");
+  grad.addColorStop(1,color+"05");
+  ctx.beginPath();
+  ctx.moveTo(gx(0),gy(prices[0]));
+  for(var i=1;i<prices.length;i++) ctx.lineTo(gx(i),gy(prices[i]));
+  ctx.lineTo(gx(prices.length-1),h-pad.b);
+  ctx.lineTo(gx(0),h-pad.b);
+  ctx.closePath();
+  ctx.fillStyle=grad;
+  ctx.fill();
+
+  // line
+  ctx.strokeStyle=color;
+  ctx.lineWidth=2.5;
+  ctx.lineJoin="round";
+  ctx.lineCap="round";
+  ctx.beginPath();
+  ctx.moveTo(gx(0),gy(prices[0]));
+  for(var i=1;i<prices.length;i++) ctx.lineTo(gx(i),gy(prices[i]));
+  ctx.stroke();
+
+  // dots
+  prices.forEach(function(v,i){
+    ctx.beginPath();
+    ctx.arc(gx(i),gy(v),4,0,Math.PI*2);
+    ctx.fillStyle=color;
+    ctx.fill();
+    ctx.strokeStyle="#0f0d0a";
+    ctx.lineWidth=1.5;
+    ctx.stroke();
+  });
+}
+
+// ═══════════════════════════════════════════════
+// DETAIL PANEL
+// ═══════════════════════════════════════════════
+function renderDetail(){
+  var dp=document.getElementById("DP");
+  if(!sel){
+    dp.innerHTML='<div class="em"><div class="bg">◎</div><p style="max-width:220px;margin-top:8px">Klik salah satu negara di peta untuk melihat datanya.</p></div>';
+    return;
+  }
+  var o=null;
+  for(var i=0;i<D.length;i++){if(D[i].id===sel){o=D[i];break}}
+  if(!o) return;
+
+  var pr=pred(o.d);
+  var rs=o.c-pr;
+  var cc=sc(o.c);
+  var stc=o.s==="Eksportir"?"#e8503a":"#3a9ce8";
+
+  var h='<div class="dt"><span class="fl">'+o.f+'</span><div><div class="cn">'+o.n+'</div>';
+  h+='<div class="bd"><span class="ba" style="color:'+stc+';border-color:'+stc+'">'+o.s+'</span>';
+  h+='<span class="ba">'+o.b+'</span>';
+  h+='<span class="ba">'+o.d.toLocaleString("id-ID")+' km</span></div></div></div>';
+
+  if(o.a){
+    var isTahan=o.a==="t";
+    var abg=isTahan?"rgba(76,195,138,.15)":"rgba(232,80,58,.15)";
+    var acl=isTahan?"#7ee0aa":"#ff8c78";
+    var alb=isTahan?"⬇ TAHAN KRISIS":"⬆ PARADOKS";
+    h+='<div style="margin-top:12px"><span class="ab" style="background:'+abg+';color:'+acl+'">'+alb+'</span></div>';
+  }
+
+  h+='<div class="bc" style="color:'+cc+'">'+(o.c>0?"+":"")+o.c+'%</div>';
+  h+='<div class="lb">LONJAKAN HARGA BBM · JAN → APR 2026</div>';
+
+  // Chart container + canvas
+  h+='<div class="cc" style="height:150px;position:relative"><canvas id="PC" style="display:block"></canvas></div>';
+
+  h+='<div class="rw"><div class="mn"><small>Harga Jan</small><strong>$'+o.p[0].toFixed(2)+'</strong></div>';
+  h+='<div class="mn"><small>Harga Apr</small><strong>$'+o.p[3].toFixed(2)+'</strong></div></div>';
+
+  h+='<div class="rw"><div class="mn"><small>Prediksi Model</small><strong>'+pr.toFixed(1)+'%</strong></div>';
+  h+='<div class="mn"><small>Residual</small><strong style="color:'+(Math.abs(rs)>20?"#e8503a":"var(--cr)")+'">'+(rs>0?"+":"")+rs.toFixed(1)+'%</strong></div></div>';
+
+  var nc=o.a?(o.a==="t"?"at":"ap"):"";
+  h+='<div class="nt '+nc+'">'+o.t;
+  if(o.r) h+='<div class="sr">📎 '+o.r+'</div>';
+  h+='</div>';
+
+  dp.innerHTML=h;
+
+  // Draw chart after a frame so canvas is in DOM and has dimensions
+  requestAnimationFrame(function(){
+    requestAnimationFrame(function(){
+      paintChart("PC",o.p,cc);
+    });
+  });
+}
+
+// ═══════════════════════════════════════════════
+// TOGGLE + LEGEND
+// ═══════════════════════════════════════════════
+function setMode(m){
+  md=m;
+  document.querySelectorAll(".tg button").forEach(function(b){b.classList.toggle("on",b.dataset.m===m)});
+  renderMap();
+  renderLegend();
+}
+
+function renderLegend(){
+  var lg=document.getElementById("LG");
+  if(md==="status"){
+    lg.innerHTML='<span><i style="background:#e8503a"></i>Eksportir</span><span><i style="background:#3a9ce8"></i>Importir</span><span><i style="background:transparent;border:1px solid #fff"></i> ⭕ Anomali</span>';
+  } else {
+    lg.innerHTML='<span><i style="background:#3fa7d6"></i>Turun</span><span><i style="background:#4cc38a"></i>&lt;10%</span><span><i style="background:#f2c14e"></i>10–25%</span><span><i style="background:#f08a3c"></i>25–45%</span><span><i style="background:#e8503a"></i>&gt;45%</span>';
+  }
+}
+
+// ═══════════════════════════════════════════════
+// INIT
+// ═══════════════════════════════════════════════
+(function(){
+  // toggle buttons
+  var tg=document.getElementById("TG");
+  ["status","spike"].forEach(function(m){
+    var b=document.createElement("button");
+    b.textContent=m==="status"?"Status":"Lonjakan";
+    b.dataset.m=m;
+    if(m==="status") b.className="on";
+    b.onclick=function(){setMode(m)};
+    tg.appendChild(b);
+  });
+
+  // click background to deselect
+  document.getElementById("M").addEventListener("click",function(){sel=null;hov=null;renderMap();renderDetail()});
+
+  renderMap();
+  renderDetail();
+  renderLegend();
+
+  // Redraw chart on resize
+  window.addEventListener("resize",function(){
+    if(sel) renderDetail();
+  });
+})();
+</script>
+</body>
+</html>
